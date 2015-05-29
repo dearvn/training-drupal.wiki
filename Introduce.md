@@ -9,4 +9,4 @@ Following the training course helping you catch up Drupal.
 + Using comand line with ubuntu
 
 ### Time
-- Needing ~4 weeks
+- Take time: ~4 weeks
